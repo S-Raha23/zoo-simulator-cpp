@@ -1,0 +1,6 @@
+build/
+*.o
+*.out
+.env
+*.key
+*.pem
