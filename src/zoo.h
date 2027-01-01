@@ -92,3 +92,32 @@ public:
     }
 };
 
+class Zoo{
+private:
+    string name;
+    vector<Animal*> animals;
+public:
+    Zoo(string name):name(name){}
+
+    void addAnimal(Animal* a){
+        animals.push_back(a);
+    }
+    int count() const{
+        return animals.size();
+    }
+
+    void dailyRoutine(){
+        cout<<"== "<<name<<" =="<<endl;
+        for(Animal* a:animals){
+            a->describe();
+            a->makeSound();
+            a->feed();
+        }
+    }
+    ~Zoo(){
+        for(Animal* a:animals){
+            delete a;
+        }
+        cout<<name<<" closed"<<endl;
+    }
+};

@@ -1,0 +1,36 @@
+animals: 4
+== City Zoo ==
+Leo, age 5
+Leo: Roar
+Leo eats meat
+Ella, age 12
+Ella: Trumpet
+Ella eats grass
+Polly, age 3
+  knows 10 words
+Polly: Hello
+Polly eats seeds and learns a word
+Pingu, age 2
+Pingu: Honk
+Pingu eats fish
+== City Zoo ==
+Leo, age 5
+Leo: Roar
+Leo eats meat
+Ella, age 12
+Ella: Trumpet
+Ella eats grass
+Polly, age 3
+  knows 11 words
+Polly: Hello
+Polly eats seeds and learns a word
+Pingu, age 2
+Pingu: Honk
+Pingu eats fish
+---
+Leo goes home
+Ella goes home
+Polly flies out
+Polly goes home
+Pingu goes home
+City Zoo closed
